@@ -1,0 +1,15 @@
+{   
+    "public_ssh_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINaAVdd0qt6pDi6SziVFNliMRWtBkqVArDI5Dl/D+wSb",
+    "vms": [
+        {
+            "name": "vm1",
+            "type": "t3.small",
+            "public_ip": true
+        },
+        {
+            "name": "vm2",
+            "type": "t3.micro",
+            "public_ip": true
+        }
+    ]
+}
